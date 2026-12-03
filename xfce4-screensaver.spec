@@ -3,10 +3,10 @@
 Name:		xfce4-screensaver
 Summary:	Screen saver and locker for Xfce4
 Version:	4.20.2
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
-URL:		https://git.xfce.org/apps/xfce4-screensaver/about/
+URL:		https://docs.xfce.org/apps/screensaver/start
 Source0:	https://archive.xfce.org/src/apps/xfce4-screensaver/%{url_ver}/xfce4-screensaver-%{version}.tar.bz2
 BuildRequires:	meson
 BuildRequires:	intltool
