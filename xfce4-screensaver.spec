@@ -70,9 +70,6 @@ Xfce libraries and the Xfconf configuration backend.
 %{_datadir}/applications/xfce4-screensaver-preferences.desktop
 %{_datadir}/dbus-1/services/org.xfce.ScreenSaver.service
 %{_datadir}/desktop-directories/xfce4-screensaver.directory
-%{_mandir}/man1/xfce4-screensaver-command.1*
-%{_mandir}/man1/xfce4-screensaver-preferences.1*
-%{_mandir}/man1/xfce4-screensaver.1*
 %{_datadir}/pixmaps/xfce-logo-white.svg
 %{_iconsdir}/hicolor/*x*/apps/org.xfce.ScreenSaver.png
 %{_iconsdir}/hicolor/scalable/apps/org.xfce.ScreenSaver.svg
